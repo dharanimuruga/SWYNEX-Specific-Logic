@@ -1,10 +1,3 @@
-
-
-
-
-
-
-
 # SWYNEX - Digital Controller Project
 
 ## 1. Project Overview
