@@ -122,3 +122,7 @@ The supplied practice data is synthetic sample data used only for learning and t
 - Missing input values are treated as INVALID INPUT.
 - Non-binary input values (values other than 0 or 1) are treated as INVALID INPUT.
 - Invalid inputs are not treated as normal logic output.
+## Additional Output & Evidence Notes
+- Saved validation log file: `validation-output.txt` (Total: 16, Passed: 16, Failed: 0; includes `T13–T16` PASS records).
+- Edge-case script note: `edge_test.py` (uncomment Tests 1–3 before running `py edge_test.py` to print Normal, Missing, and Invalid input results).
+-
