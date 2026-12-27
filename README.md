@@ -42,7 +42,7 @@ Output = NOT Reset AND Enable AND Input A AND Input B
 - truth_table.py - Generates truth table.
 - truth-table.csv - Generated truth table.
 - validate.py - Validates supplied practice data.
-- edge_tests.py - Tests missing and invalid inputs.
+- edge_test.py - Tests missing and invalid inputs.
 - validation-template.csv - Validation evidence.
 - practice-data.csv - Supplied practice data.
 - data-dictionary.csv - Supplied data definitions.
